@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bubble gradients — soft, living gradients for Figma</title>
+  <meta name="description" content="A Figma plugin for soft, morphing bubble gradients. Shuffle until you love it, apply it to any layer, and hand it off as live code." />
+  <link rel="icon" type="image/png" href="assets/icon-64.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== Header ========== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img src="assets/icon-64.png" alt="" width="28" height="28" />
+        <span>Bubble gradients</span>
+      </a>
+      <nav class="nav">
+        <a href="#how">How it works</a>
+        <a href="#examples">Examples</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="button primary small" data-figma href="#"><span class="label-long">Get Bubble gradients</span><span class="label-short">Get it</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== Hero: a live gradient ========== -->
+    <section class="hero">
+      <div class="hero-gradient" id="hero-gradient" data-bubbles="0" data-mouse></div>
+      <div class="container hero-content">
+        <p class="eyebrow">A plugin for Figma</p>
+        <h1>Soft, living gradients.<br />Made in seconds.</h1>
+        <p class="lead">Blobs of color that melt into each other as they drift. Apply them to any layer in Figma, or hand them off as <span class="underline">live code</span>.</p>
+        <div class="actions">
+          <a class="button light" data-figma href="#">Get it on Figma</a>
+          <a class="button outline-light" data-figma href="#">Try it free for 7 days</a>
+        </div>
+      </div>
+      <button class="shuffle-pill" type="button" data-shuffle="hero-gradient" data-scenes="0,1,2,3,4,5,6,7" aria-label="Show another gradient">
+        <span aria-hidden="true">‹</span> Shuffle <span aria-hidden="true">›</span>
+      </button>
+    </section>
+
+    <!-- ========== Benefits ========== -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="feature">
+          <div class="feature-text">
+            <h3>Shuffle until you love it</h3>
+            <p>Every click is a completely new gradient: new colors, new shapes, new motion. Step back to any version, then fine-tune the colors, size and movement by hand.</p>
+          </div>
+          <div class="feature-visual composition comp-shuffle">
+            <div class="shape big blob-a" id="shuffle-demo" data-bubbles="2"></div>
+            <div class="shape small circle" id="shuffle-demo-2" data-bubbles="9"></div>
+            <button class="shuffle-pill on-card" type="button" data-shuffle="shuffle-demo,shuffle-demo-2" data-scenes="2,4,9,10,12,13,7,8">
+              <span aria-hidden="true">‹</span> Shuffle <span aria-hidden="true">›</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="feature reverse">
+          <div class="feature-text">
+            <h3>Use it on any shape</h3>
+            <p>Apply your gradient as a fill to any layer in Figma: frames, cards, buttons, even an organic blob. A native noise effect is added too, so you can tweak or remove it right in Figma.</p>
+          </div>
+          <div class="feature-visual composition comp-fill">
+            <div class="shape big blob-b" data-bubbles="3"></div>
+            <!-- A simplified Figma layer panel, showing the gradient as a regular fill -->
+            <div class="mock-panel inspector" aria-hidden="true">
+              <div class="mock-section">
+                <div class="mock-title">Fill</div>
+                <div class="mock-row">
+                  <span class="mock-thumb" data-bubbles="3" data-paused></span>
+                  <span>Image</span>
+                  <span class="mock-value">100%</span>
+                </div>
+              </div>
+              <div class="mock-section">
+                <div class="mock-title">Effects</div>
+                <div class="mock-row">
+                  <span class="mock-noise"></span>
+                  <span>Noise</span>
+                  <span class="mock-value">15%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-text">
+            <h3>Tweak the gradient as many times as you wish</h3>
+            <p>Not happy with the gradient yet? Select the shape, launch Bubble gradients again, and tweak it till it's perfect.</p>
+            <p>The gradient is safely stored in the Figma file, so you, or anyone with Bubble gradients installed, can tweak it as needed.</p>
+          </div>
+          <div class="feature-visual composition comp-editor">
+            <div class="shape big blob-c" data-bubbles="6"></div>
+            <!-- A simplified version of the plugin's settings panel -->
+            <div class="mock-panel editor" aria-hidden="true">
+              <div class="mock-section">
+                <div class="mock-title">Blobs</div>
+                <div class="mock-slider"><span>Count</span><i style="--v: 50%"></i></div>
+                <div class="mock-slider"><span>Size</span><i style="--v: 62%"></i></div>
+              </div>
+              <div class="mock-section">
+                <div class="mock-title">Colors <span class="mock-shuffle">Shuffle</span></div>
+                <div class="mock-swatches">
+                  <i style="background:#c88cf5"></i><i style="background:#45abed"></i><i style="background:#f07cb5"></i><i style="background:#a49def"></i><i style="background:#3fabc6"></i>
+                </div>
+              </div>
+              <div class="mock-section">
+                <div class="mock-title">Movement</div>
+                <div class="mock-segmented"><b>All around</b><span>Up and down</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature reverse">
+          <div class="feature-text">
+            <h3>Your colors, your design system</h3>
+            <p>Pick any color, or use your Figma file's color styles and color variables, including gradient styles, exactly as you defined them.</p>
+          </div>
+          <div class="feature-visual composition comp-colors">
+            <div class="shape big blob-a" data-bubbles="10"></div>
+            <div class="shape small blob-c" data-bubbles="5"></div>
+            <div class="shape tiny circle" data-bubbles="11"></div>
+            <div class="swatch-panel">
+              <div class="swatch-heading">Color styles</div>
+              <div class="swatch-row"><span class="dot style" style="background:#235fff"></span>Brand / Blue</div>
+              <div class="swatch-row"><span class="dot style" style="background:linear-gradient(135deg,#ff7a00,#ff2d87)"></span>Brand / Sunset</div>
+              <div class="swatch-heading">Color variables</div>
+              <div class="swatch-row"><span class="dot variable" style="background:#00c2a8"></span>Accent</div>
+              <div class="swatch-row"><span class="dot variable" style="background:#b588f5"></span>Lilac</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Highlight: export as code ========== -->
+    <section class="section dark" id="code">
+      <div class="container feature">
+        <div class="feature-text">
+          <p class="eyebrow">Hand-off, solved</p>
+          <h2>From Figma to live website, without the guesswork</h2>
+          <p>Animations often get lost on the way to development: they end up as a static image, or never get built. With <strong>Export as code</strong>, you get one HTML file that plays your gradient live in any browser.</p>
+          <ul class="checks">
+            <li>Plain HTML and CSS your developers can read and drop in</li>
+            <li>Colors as CSS variables, easy to restyle</li>
+            <li>Includes the blob that follows the mouse, if you want it</li>
+          </ul>
+        </div>
+        <div class="feature-visual code-visual">
+          <div class="frame code-preview" data-bubbles="0"></div>
+          <pre class="code"><code><span class="c">/* Colors: change these to restyle the gradient */</span>
+:root {
+  <span class="p">--background</span>: linear-gradient(44deg, #1f0f41, #381a43);
+  <span class="p">--blob-1</span>: #7cc1f6;
+  <span class="p">--blob-2</span>: #f157f6;
+  <span class="p">--blob-3</span>: #90a5f2;
+}
+
+.blobs {
+  <span class="p">filter</span>: blur(calc(var(--unit) * 0.085));
+}
+.blob {
+  <span class="p">mix-blend-mode</span>: hard-light;
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Examples ========== -->
+    <section class="section" id="examples">
+      <div class="container">
+        <h2 class="section-title">Made with Bubble gradients</h2>
+        <p class="section-lead">Every one of these came from a single click on Shuffle.</p>
+        <div class="gallery">
+          <div data-bubbles="3"></div>
+          <div data-bubbles="2"></div>
+          <div data-bubbles="8"></div>
+          <div data-bubbles="9"></div>
+          <div data-bubbles="10"></div>
+          <div data-bubbles="11"></div>
+          <div data-bubbles="12"></div>
+          <div data-bubbles="7"></div>
+          <div data-bubbles="13"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Pricing ========== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <h2 class="section-title">One plan. Everything included.</h2>
+        <div class="pricing">
+          <div class="pricing-main">
+            <div class="price"><span class="amount">$10</span><span class="per"> / year</span></div>
+            <p class="price-note">or monthly, if you prefer</p>
+            <a class="button primary" data-figma href="#">Start your free trial</a>
+            <p class="price-footnote">Bought and managed through your Figma account.</p>
+          </div>
+          <ul class="checks pricing-list">
+            <li>7-day free trial</li>
+            <li>Unlimited gradients, applied to any layer</li>
+            <li>Export as code</li>
+            <li>Your color styles and variables</li>
+            <li>All future updates</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <details>
+          <summary>Can I try it before buying?</summary>
+          <p>Yes. Every new user gets a 7-day free trial with everything included. After that, you can keep opening the plugin and exploring, but applying and exporting need a subscription.</p>
+        </details>
+        <details>
+          <summary>How does the license work?</summary>
+          <p>Bubble gradients is sold through Figma. Your subscription is tied to your Figma account, so there are no license keys to manage.</p>
+        </details>
+        <details>
+          <summary>Can I use it on multiple devices?</summary>
+          <p>Yes. It works anywhere you're signed in to your Figma account: any computer, the desktop app or the browser.</p>
+        </details>
+        <details>
+          <summary>Is there a team license?</summary>
+          <p>Not at the moment. Figma sells plugins per person, so each team member subscribes with their own Figma account.</p>
+        </details>
+        <details>
+          <summary>Can I cancel anytime?</summary>
+          <p>Yes, from your Figma account. You keep access until the end of the period you've paid for.</p>
+        </details>
+        <details>
+          <summary>What do I get with Export as code?</summary>
+          <p>One HTML file that plays your gradient live in any browser. It's plain HTML and CSS (plus a few lines of JavaScript if the mouse blob is on), with the colors as CSS variables, ready to hand to a developer.</p>
+        </details>
+        <details>
+          <summary>Does the exported code look exactly like the plugin?</summary>
+          <p>Very close. Browsers blur and blend slightly differently, and diamond gradients have no CSS equivalent, so they're shown as radial gradients in the code.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ========== Closing call to action ========== -->
+    <section class="closing">
+      <div class="closing-gradient" data-bubbles="6"></div>
+      <div class="container closing-content">
+        <h2>Start making bubble gradients in seconds</h2>
+        <a class="button primary" data-figma href="#">Get it on Figma</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> oodesign</span>
+      <a href="mailto:support@oodesign.me">support@oodesign.me</a>
+    </div>
+  </footer>
+
+  <script src="js/gradients.js"></script>
+  <script src="js/bubbles.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
