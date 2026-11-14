@@ -1,8 +1,8 @@
 // Small page settings, in one place.
 
 // The plugin's page on Figma Community. Every "Get it on Figma" button uses
-// this link. Replace it once the plugin is published.
-const FIGMA_URL = '#pricing';
+// this link.
+const FIGMA_URL = 'https://www.figma.com/community/plugin/1703554735985419032/bubble-gradients';
 
 for (const link of document.querySelectorAll('[data-figma]')) {
   link.href = FIGMA_URL;
