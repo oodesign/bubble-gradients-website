@@ -75,6 +75,33 @@ p { margin: 0 0 16px; }
 .button.wide { width: 100%; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 
+/* "Coming soon": shaped like a button, but it isn't one (not a link, no hover),
+   while Figma reviews the plugin. Outlined in the accent on light backgrounds,
+   in white on top of a gradient. When the plugin is live, swap these back for
+   the "Get it on Figma" buttons (see git history). */
+.soon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 26px;
+  border-radius: 24px;
+  border: 1.5px solid var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 16px;
+  white-space: nowrap;
+  cursor: default;
+  user-select: none;
+}
+.soon.on-gradient {
+  color: #ffffff;
+  border-color: rgb(255 255 255 / 0.75);
+  background: rgb(255 255 255 / 0.16);
+  backdrop-filter: blur(10px);
+}
+.soon.small { height: 36px; padding: 0 18px; font-size: 14px; }
+
 /* --- Header -------------------------------------------------------------- */
 .header {
   position: fixed;
@@ -347,7 +374,8 @@ details p { color: var(--muted); margin: 0; padding-top: 12px; overflow: hidden;
   .hero .container { width: calc(100% - 56px); }
   .hero-content { padding: 48px 0 104px; }
   .hero .shuffle-pill { right: 28px; bottom: 28px; }
-  .header .button.small { height: 32px; padding: 0 16px; font-size: 13px; }
+  .header .button.small,
+  .header .soon.small { height: 32px; padding: 0 16px; font-size: 13px; }
   .label-long { display: none; }
   .label-short { display: inline; }
   .code { margin: -40px 8px 0; font-size: 12px; }
